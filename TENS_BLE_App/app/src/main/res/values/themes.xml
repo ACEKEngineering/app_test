@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Use an AppCompat theme to prevent crashes -->
+    <style name="Theme.TENS_BLE_App" parent="Theme.AppCompat.Light.NoActionBar" />
+
+</resources>

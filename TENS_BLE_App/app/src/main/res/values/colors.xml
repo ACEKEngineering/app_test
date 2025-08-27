@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="light_blue">#D6EAF8</color>  <!-- Background Color -->
+    <color name="medium_blue">#3498DB</color>  <!-- Button Color -->
+    <color name="dark_blue">#2E86C1</color>  <!-- Darker Button Color -->
+</resources>
